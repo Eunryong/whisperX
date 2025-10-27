@@ -1,0 +1,15 @@
+=== 전체 텍스트 ===
+
+Whisper AI, Fast, Accurate Transcription Need quick, accurate transcriptions? Whisper AI has you covered. Whisper AI by OpenAI transcribes audio with high accuracy using AI. 오디오를 업로드하여 글자, 글자, 아티클들을 준비하기 위해 깨끗한 트랜스크립스를 제공하십시오. 여러 언어나 악센트를 지원하여 글로벌하게 활용하십시오. 포드캐스터들, 유튜버들, 그리고 전문가들에게도 도움이 되십시오. 맨윌리 트랜스크립스를 멈추지 마십시오. AI가 해결하십시오. 매일 생산하는 AI 생산학을 따라하십시오.
+
+=== 타임스탬프 포함 ===
+
+[0.03s - 11.66s] Whisper AI, Fast, Accurate Transcription Need quick, accurate transcriptions?
+[11.68s - 13.28s] Whisper AI has you covered.
+[13.30s - 15.51s] Whisper AI by OpenAI transcribes audio with high accuracy using AI.
+[16.47s - 27.24s] 오디오를 업로드하여 글자, 글자, 아티클들을 준비하기 위해 깨끗한 트랜스크립스를 제공하십시오.
+[27.26s - 28.92s] 여러 언어나 악센트를 지원하여 글로벌하게 활용하십시오.
+[30.49s - 34.06s] 포드캐스터들, 유튜버들, 그리고 전문가들에게도 도움이 되십시오.
+[34.08s - 35.78s] 맨윌리 트랜스크립스를 멈추지 마십시오.
+[35.80s - 36.54s] AI가 해결하십시오.
+[36.58s - 37.12s] 매일 생산하는 AI 생산학을 따라하십시오.
